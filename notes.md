@@ -14,3 +14,27 @@
 4. What did the test page print for each row? ...
 5. What would happen to the data if two visitors saved at the same instant without a lock? ...
 
+## Task 6: upload
+| Test | Result |
+| Normal PNG | ... |
+| File over 1 MB | ... |
+| fake.jpg (really text) | ... |
+| shell.png (really PHP) | ... |
+ 
+1. Why is the real type checked with finfo and not with the file name or the browser's type? ...
+2. Why does the file get a random name? ...
+3. What does .htaccess in uploads protect against? ...
+4. Which PHP settings limit upload size? (Search upload_max_filesize in php.ini.) ...
+ 
+## Task 7: attack table
+| # | What I did | What happened | Code that stopped it |
+| 1 | ... | ... | ... |
+| 2 | ... | ... | ... |
+| 3 | ... | ... | ... |
+| 4 | ... | ... | ... |
+| 5 | ... | ... | ... |
+| 6 | ... | ... | ... |
+| 7 | ... | ... | ... |
+| 8 | ... | ... | ... |
+ 
+Something I would still improve (hint: CSRF tokens for forms, login for the admin pages, a real database): ...
